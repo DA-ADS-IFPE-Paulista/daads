@@ -13,14 +13,14 @@
     },
     {
         "nome": "Victor Montes",
-        "diretoria": "Direção Geral",
-        "cargo": "Membro",
+        "diretoria": "Diretoria de Comunicação",
+        "cargo": "Diretor",
         "foto": "assets/img/membros/victor_montes.jpg"
     },
     {
         "nome": "Ingrid Vitória",
         "diretoria": "Diretoria de Mídia",
-        "cargo": "Diretor",
+        "cargo": "Diretora",
         "foto": "assets/img/membros/ingrid_vitoria.jpg"
     },
     {
@@ -46,6 +46,12 @@
         "diretoria": "Diretoria de Comunicação",
         "cargo": "Membro",
         "foto": "assets/img/membros/deise_ellen.jpg"
+    },
+    {
+        "nome": "Emylly Freire",
+        "diretoria": "Diretoria de Comunicação",
+        "cargo": "Membro",
+        "foto": "assets/img/membros/emylly_freire.jpg"
     },
     {
         "nome": "Anderson Batista",
