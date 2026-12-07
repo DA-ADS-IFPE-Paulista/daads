@@ -36,6 +36,12 @@
         "foto": "assets/img/membros/marcio_luan.jpg"
     },
     {
+        "nome": "Manu Andrade",
+        "diretoria": "Diretoria de Acessibilidade e Inclusão",
+        "cargo": "Diretora",
+        "foto": "assets/img/membros/manu_andrade.jpg"
+    },
+    {
         "nome": "Beatriz Pereira",
         "diretoria": "Diretoria de Comunicação",
         "cargo": "Membro",
@@ -54,9 +60,39 @@
         "foto": "assets/img/membros/emylly_freire.jpg"
     },
     {
+        "nome": "Ana Carolina",
+        "diretoria": "Diretoria de Mídia",
+        "cargo": "Membro",
+        "foto": "assets/img/membros/ana_carolina.jpg"
+    },
+    {
+        "nome": "Mariana Clarice",
+        "diretoria": "Diretoria de Mídia",
+        "cargo": "Membro",
+        "foto": "assets/img/membros/mariana_clarice.jpg"
+    },
+    {
         "nome": "Anderson Batista",
         "diretoria": "Diretoria Administrativa",
         "cargo": "Membro",
         "foto": "assets/img/membros/anderson_batista.jpg"
+    },
+    {
+        "nome": "Bruno Rodrigues",
+        "diretoria": "Diretoria Administrativa",
+        "cargo": "Membro",
+        "foto": "assets/img/membros/bruno_rodrigues.jpg"
+    },
+    {
+        "nome": "Ronald Oliveira",
+        "diretoria": "Diretoria Administrativa",
+        "cargo": "Membro",
+        "foto": "assets/img/membros/ronald_oliveira.jpg"
+    },
+    {
+        "nome": "Khyuanne Florêncio",
+        "diretoria": "Diretoria Financeira",
+        "cargo": "Membro",
+        "foto": "assets/img/membros/khyuanne_florencio.jpg"
     }
 ]
