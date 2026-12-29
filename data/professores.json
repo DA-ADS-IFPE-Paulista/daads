@@ -112,7 +112,7 @@
     },
     {
         "nome": "David Alain do Nascimento",
-        "email": "david.alain@paulista.ifpe.edu.br",
+        "email": "david.nascimento@paulista.ifpe.edu.br",
         "foto": "assets/img/professores/david-alain.png",
         "formacao": [
             { "nivel": "Graduação", "curso": "Engenharia da Computação", "instituicao": "UPE", "ano": "2011" },
